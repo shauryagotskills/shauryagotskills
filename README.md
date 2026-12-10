@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="pngegg.png" alt="Shaurya Shukla" width="200";"/>
+<img src="pngegg.png" alt="Shaurya Shukla" width="200"/>
 
 <br/><br/>
 
