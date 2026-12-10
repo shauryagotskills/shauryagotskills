@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="./profile.png" alt="Shaurya Shukla" width="200" style="border-radius:50%; border:5px solid #00D4FF; box-shadow:0 0 30px #00D4FF, 0 0 60px #FF2E88, 0 0 100px #7B2FF7;"/>
+<img src="aifreeforever-edited-1796890240245.png" alt="Shaurya Shukla" width="200" style="border-radius:50%; border:5px solid #00D4FF; box-shadow:0 0 30px #00D4FF, 0 0 60px #FF2E88, 0 0 100px #7B2FF7;"/>
 
 <br/><br/>
 
