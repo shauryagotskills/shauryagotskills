@@ -2,22 +2,29 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,25:7B2FF7,50:FF2E88,75:FFB800,100:00D4FF&height=320&section=header&text=SHAURYA%20SHUKLA&fontSize=72&fontColor=ffffff&fontAlignY=40&desc=%3E%20OSINT%20TOOL%20DEVELOPER%20%C2%B7%20FULL%20STACK%20ENGINEER%20%C2%B7%20API%20CREATOR&descSize=18&descAlignY=62&animation=twinkling&reversal=true" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2400&pause=600&color=00D4FF&center=true&vCenter=true&width=820&height=60&lines=%24+whoami+%3D%3E+shaurya.shukla;%24+cat+skills.txt+%7C+grep+osint;%24+python+build.py+--target%3Dthe+web;%24+node+server.js+%26%26+ship(it);%24+echo+%22let%27s+build+something+legendary%22" alt="typing"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,15:7B2FF7,30:FF2E88,45:FFB800,60:00FF9D,75:FF2E88,90:7B2FF7,100:00D4FF&height=360&section=header&text=SHAURYA%20SHUKLA&fontSize=78&fontColor=ffffff&fontAlignY=38&desc=%3E%20OSINT%20TOOL%20DEVELOPER%20%C2%B7%20FULL%20STACK%20ENGINEER%20%C2%B7%20API%20CREATOR&descSize=20&descAlignY=60&animation=twinkling&reversal=true" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=FF2E88&center=true&vCenter=true&width=700&height=40&lines=Python+%7C+C+%7C+Java+%7C+JavaScript+%7C+TypeScript;Node.js+%7C+React+%7C+Flask+%7C+MongoDB+%7C+MySQL;OSINT+%7C+APIs+%7C+Automation+%7C+Full+Stack" alt="stack typing"/>
+<img src="./profile.png" alt="Shaurya Shukla" width="200" style="border-radius:50%; border:5px solid #00D4FF; box-shadow:0 0 30px #00D4FF, 0 0 60px #FF2E88, 0 0 100px #7B2FF7;"/>
 
 <br/><br/>
 
-<a href="https://github.com/Shauryagotskills">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=2300&pause=550&color=00D4FF&center=true&vCenter=true&width=860&height=64&lines=%24+whoami+%3D%3E+shaurya.shukla;%24+cat+skills.txt+%7C+grep+osint;%24+python+build.py+--target%3Dthe+web;%24+node+server.js+%26%26+ship(it);%24+echo+%22let%27s+build+something+legendary%22" alt="typing"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=700&color=FF2E88&center=true&vCenter=true&width=760&height=44&lines=Python+%7C+C+%7C+Java+%7C+JavaScript+%7C+TypeScript;Node.js+%7C+React+%7C+Flask+%7C+MongoDB+%7C+MySQL;OSINT+%7C+APIs+%7C+Automation+%7C+Full+Stack;Security+%7C+Scale+%7C+Speed+%7C+Ship+It" alt="stack typing"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=22&duration=3200&pause=900&color=FFB800&center=true&vCenter=true&width=720&height=44&lines=%E2%9A%A1+BUILD+FAST+%E2%9A%A1;%E2%9A%A1+BREAK+NOTHING+%E2%9A%A1;%E2%9A%A1+SHIP+EVERYTHING+%E2%9A%A1" alt="motto typing"/>
+
+<br/>
+
+<a href="https://github.com/ShauryaShukla">
   <img src="https://img.shields.io/github/followers/ShauryaShukla?style=for-the-badge&logo=github&color=00D4FF&labelColor=0d1117&label=FOLLOWERS"/>
 </a>
 <img src="https://komarev.com/ghpvc/?username=ShauryaShukla&style=for-the-badge&color=FF2E88&labelColor=0d1117&label=VISITORS"/>
 <img src="https://img.shields.io/badge/STATUS-ONLINE%20%26%20SHIPPING-00FF9D?style=for-the-badge&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-7B2FF7?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/COFFEE-FUELED-FFB800?style=for-the-badge&labelColor=0d1117"/>
 
 <br/><br/>
 
@@ -74,7 +81,7 @@ I build fast, secure, animated web experiences, automate the boring stuff with P
 - 🌐 **Full Stack Apps** - React front ends, Node + Flask back ends
 - 🔌 **API Architecture** - REST design, auth, rate limiting, docs
 - 🤖 **Automation** - Python scripts that never sleep
--  **UI Motion** - CSS animations, micro-interactions, polish
+- **UI Motion** - CSS animations, micro-interactions, polish
 - 🔐 **Security First** - safe, responsible intelligence tooling
 
 </td>
@@ -83,7 +90,7 @@ I build fast, secure, animated web experiences, automate the boring stuff with P
 
 ---
 
-##  Featured Missions
+## Featured Missions
 
 <table>
 <tr>
@@ -116,13 +123,13 @@ Documented, rate-limited REST API built for developers who hate surprises.
 
 <div align="center">
 
-> **More projects live in the pinned repositories above. Click, explore, star.** 
+> **More projects live in the pinned repositories above. Click, explore, star.**
 
 </div>
 
 ---
 
-##  Live Stats
+## Live Stats
 
 <div align="center">
 
@@ -170,16 +177,15 @@ open_to:
 <a href="mailto:shauryagotskills@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/>
 </a>
-<a href="https://linkedin.com/in/your-profile">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/>
-</a>
-<a href="https://github.com/ShauryaShukla">
+
+
+<a href="https://github.com/shauryagotskills">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/>
 </a>
 <a href="https://shaurya-got-skills.vercel.app">
   <img src="https://img.shields.io/badge/PORTFOLIO-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117"/>
 </a>
-<a href="https://x.com/your-handle">
+<a href="https://instagram.com/lame.shaurya">
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117"/>
 </a>
 
